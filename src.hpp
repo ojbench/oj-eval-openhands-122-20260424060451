@@ -5,6 +5,7 @@
 #include "event.h"
 #include <vector>
 #include <algorithm>
+#include <iostream>
 
 // Implementation of CustomNotifyLateEvent::GetNotification
 inline std::string CustomNotifyLateEvent::GetNotification(int n) const {
